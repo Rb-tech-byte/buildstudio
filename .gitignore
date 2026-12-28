@@ -1,0 +1,8 @@
+node_modules
+dist
+backend/config.local.php
+backend/uploads/*
+!backend/uploads/.gitkeep
+.env.local
+.DS_Store
+*.log
